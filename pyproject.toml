@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "smbvulncheck"
+version = "1.0.0"
+description = "One pass over every SMB server: the EternalBlue patch test, the DoublePulsar backdoor ping, SMB 3.1.1 compression on the Windows builds SMBGhost hit, and the Samba version against SambaCry, vfs_fruit, netlogon and the support window. Nothing is exploited and no account is needed."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "BegdeBekir"}]
+keywords = ["pentest", "security", "network", "smb", "ms17-010", "eternalblue", "doublepulsar", "smbghost", "cve-2020-0796", "samba", "sambacry"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Environment :: Console",
+    "Intended Audience :: Information Technology",
+    "Topic :: Security",
+    "Topic :: System :: Networking",
+]
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.urls]
+Homepage = "https://github.com/BegdeBekir/SMBVulnCheck"
+Issues = "https://github.com/BegdeBekir/SMBVulnCheck/issues"
+
+[project.scripts]
+smbvulncheck = "smbvulncheck.cli:main"
+
+[tool.setuptools]
+packages = ["smbvulncheck"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
