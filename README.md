@@ -4,6 +4,10 @@
 
 **One pass over every SMB server: the EternalBlue patch test, the DoublePulsar backdoor ping, SMB 3.1.1 compression on the Windows builds SMBGhost hit, and the Samba version against SambaCry, vfs_fruit, netlogon and the support window. Nothing is exploited and no account is needed.**
 
+![SMBVulnCheck — a real run](docs/demo.svg)
+
+<sub>A real run, recorded for this README — where it ran is in the window title and under [Tested against](#tested-against).</sub>
+
 Some SMB findings end an internal test on the first day. SMBVulnCheck looks for them the way Nmap's NSE scripts do —
 by asking questions whose answers differ between patched and unpatched servers — and never sends an exploit:
 
